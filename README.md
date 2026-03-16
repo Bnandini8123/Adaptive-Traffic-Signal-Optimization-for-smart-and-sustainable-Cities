@@ -1,0 +1,2 @@
+# Adaptive-Traffic-Signal-Optimization-for-smart-and-sustainable-Cities
+Urban traffic congestion worsens due to static signal systems that cannot adapt to real-time conditions. An intelligent traffic management system can analyze vehicle density, camera feeds, and road data to dynamically adjust signal timings, improving traffic flow, reducing congestion, fuel use, and emissions for smarter, sustainable city mobility.
